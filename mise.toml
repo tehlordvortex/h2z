@@ -1,0 +1,8 @@
+[tools]
+go = "1.25.6"
+"go:github.com/summerwind/h2spec/cmd/h2specd" = "2.2.1+incompatible"
+jj = "0.37.0"
+zig = "master"
+
+[env]
+_.path = ["vendor/zig/bin"]
